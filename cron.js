@@ -1,0 +1,6 @@
+const cron = require("node-cron");
+console.log("Cron Job started");
+
+cron.schedule('*/5 * * * * *', () => {
+  console.log('running a task every 5 seconds',new Date().toISOString());
+});
